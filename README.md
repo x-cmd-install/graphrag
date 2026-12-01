@@ -14,11 +14,11 @@ x install graphrag
 
 ## Code insight
 
-Total: **52,696** lines of code across **652** files in the top 5 languages.
+Total: **53,224** lines of code across **654** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 41,493 | 2,024 | 8,126 | 579 |
+| Python | 42,021 | 2,028 | 8,165 | 581 |
 | Json | 7,270 | 0 | 0 | 8 |
 | Jupyter | 2,806 | 703 | 736 | 40 |
 | Toml | 639 | 27 | 49 | 11 |
@@ -33,26 +33,26 @@ Total: **52,696** lines of code across **652** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.3.0` (2026-10-08)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 36,786 · **Forks**: 3,900 · **Open issues**: 887 · **Contributors**: 4,368
+- **Stars**: 36,801 · **Forks**: 3,903 · **Open issues**: 887 · **Contributors**: 4,375
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 767 · **Open PRs**: 36 · **Closed issues**: 852 · **Open issues**: 35 · **Commits**: 500
+- **Releases**: 44 · **Merged PRs**: 769 · **Open PRs**: 34 · **Closed issues**: 852 · **Open issues**: 35 · **Commits**: 502
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 1 | 7 | 4 | 14 | 1 |
-| last60d | 2026-10-01 | 1 | 4 | 7 | 8 | 24 | 5 |
-| 90d | 2026-09-01 | 2 | 8 | 7 | 13 | 32 | 9 |
-| last180d | 2026-06-03 | 4 | 31 | 11 | 30 | 34 | 32 |
-| 360d | 2025-12-05 | 15 | 100 | 36 | 78 | 35 | 85 |
-| last720d | 2024-12-10 | 30 | 268 | 36 | 310 | 35 | 233 |
+| 30d | 2026-11-01 | 0 | 3 | 5 | 4 | 14 | 3 |
+| last60d | 2026-10-02 | 1 | 6 | 5 | 8 | 24 | 7 |
+| 90d | 2026-09-02 | 2 | 10 | 5 | 13 | 31 | 11 |
+| last180d | 2026-06-04 | 4 | 33 | 9 | 30 | 34 | 34 |
+| 360d | 2025-12-06 | 15 | 102 | 34 | 78 | 35 | 87 |
+| last720d | 2024-12-11 | 30 | 269 | 34 | 307 | 35 | 231 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for graphrag lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:13:56Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:05:05Z._
