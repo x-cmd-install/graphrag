@@ -14,7 +14,7 @@ x install graphrag
 
 ## Code insight
 
-Total: **53,283** lines of code across **654** files in the top 5 languages.
+Total: **53,286** lines of code across **654** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,26 +33,26 @@ Total: **53,283** lines of code across **654** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.3.0` (2026-10-08)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 37,062 · **Forks**: 3,932 · **Open issues**: 894 · **Contributors**: 4,393
+- **Stars**: 37,084 · **Forks**: 3,935 · **Open issues**: 894 · **Contributors**: 4,394
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 770 · **Open PRs**: 35 · **Closed issues**: 852 · **Open issues**: 42 · **Commits**: 503
+- **Releases**: 44 · **Merged PRs**: 771 · **Open PRs**: 34 · **Closed issues**: 852 · **Open issues**: 42 · **Commits**: 504
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 4 | 6 | 2 | 17 | 4 |
-| last60d | 2026-10-15 | 0 | 5 | 6 | 6 | 24 | 5 |
-| 90d | 2026-09-15 | 2 | 10 | 6 | 10 | 35 | 11 |
-| last180d | 2026-06-17 | 4 | 34 | 9 | 30 | 41 | 35 |
-| 360d | 2025-12-19 | 15 | 99 | 35 | 74 | 42 | 88 |
-| last720d | 2024-12-24 | 28 | 258 | 35 | 287 | 42 | 219 |
+| 30d | 2026-11-15 | 0 | 5 | 5 | 2 | 17 | 5 |
+| last60d | 2026-10-16 | 0 | 6 | 5 | 6 | 23 | 6 |
+| 90d | 2026-09-16 | 2 | 11 | 5 | 10 | 35 | 12 |
+| last180d | 2026-06-18 | 4 | 35 | 8 | 30 | 40 | 36 |
+| 360d | 2025-12-20 | 15 | 100 | 34 | 74 | 42 | 89 |
+| last720d | 2024-12-25 | 28 | 259 | 34 | 287 | 42 | 220 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for graphrag lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:49:06Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:11:01Z._
