@@ -37,22 +37,22 @@ Total: **53,286** lines of code across **654** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 37,175 · **Forks**: 3,954 · **Open issues**: 896 · **Contributors**: 4,373
+- **Stars**: 37,185 · **Forks**: 3,956 · **Open issues**: 898 · **Contributors**: 4,372
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 771 · **Open PRs**: 34 · **Closed issues**: 852 · **Open issues**: 44 · **Commits**: 504
+- **Releases**: 44 · **Merged PRs**: 771 · **Open PRs**: 34 · **Closed issues**: 852 · **Open issues**: 46 · **Commits**: 504
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 4 | 5 | 1 | 17 | 4 |
-| last60d | 2026-10-23 | 0 | 6 | 5 | 5 | 24 | 6 |
-| 90d | 2026-09-23 | 2 | 8 | 5 | 9 | 36 | 9 |
-| last180d | 2026-06-25 | 4 | 35 | 7 | 29 | 42 | 36 |
-| 360d | 2025-12-27 | 15 | 100 | 34 | 74 | 44 | 89 |
-| last720d | 2025-01-01 | 28 | 253 | 34 | 280 | 44 | 217 |
+| 30d | 2026-11-23 | 0 | 3 | 5 | 0 | 18 | 4 |
+| last60d | 2026-10-24 | 0 | 6 | 5 | 5 | 26 | 6 |
+| 90d | 2026-09-24 | 2 | 8 | 5 | 9 | 38 | 9 |
+| last180d | 2026-06-26 | 4 | 35 | 7 | 28 | 44 | 36 |
+| 360d | 2025-12-28 | 15 | 100 | 34 | 74 | 46 | 89 |
+| last720d | 2025-01-02 | 28 | 252 | 34 | 280 | 46 | 217 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for graphrag lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:13Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:17Z._
