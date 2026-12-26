@@ -37,7 +37,7 @@ Total: **53,286** lines of code across **654** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 37,206 · **Forks**: 3,958 · **Open issues**: 899 · **Contributors**: 4,376
+- **Stars**: 37,352 · **Forks**: 3,977 · **Open issues**: 899 · **Contributors**: 4,375
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **53,286** lines of code across **654** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 3 | 4 | 0 | 19 | 4 |
-| last60d | 2026-10-26 | 0 | 6 | 5 | 4 | 27 | 6 |
-| 90d | 2026-09-26 | 1 | 8 | 5 | 9 | 38 | 9 |
-| last180d | 2026-06-28 | 4 | 35 | 7 | 28 | 45 | 36 |
-| 360d | 2025-12-30 | 15 | 98 | 34 | 74 | 47 | 89 |
-| last720d | 2025-01-04 | 28 | 249 | 34 | 279 | 47 | 211 |
+| 30d | 2026-11-26 | 0 | 3 | 4 | 0 | 19 | 4 |
+| last60d | 2026-10-27 | 0 | 6 | 5 | 4 | 26 | 6 |
+| 90d | 2026-09-27 | 1 | 8 | 5 | 9 | 37 | 9 |
+| last180d | 2026-06-29 | 4 | 35 | 7 | 28 | 45 | 36 |
+| 360d | 2025-12-31 | 15 | 98 | 34 | 73 | 47 | 89 |
+| last720d | 2025-01-05 | 28 | 249 | 34 | 279 | 47 | 211 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for graphrag lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:34:23Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:19:44Z._
